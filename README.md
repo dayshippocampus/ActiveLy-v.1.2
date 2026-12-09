@@ -6,7 +6,7 @@
 
 Developed as part of the *App Entwicklung* course (SoSe 2026) in the **Digital Medicine (B.Sc.)** program at **Technische Hochschule Mittelhessen (THM)**.
 
-**Documentation:** [Presentation (PDF)](docs/ActiveLy_Presentation.pdf) · [Pflichtenheft (PDF)](docs/Candrawati_Revision_Pflichtenheft_App_Entwicklung_ActiveLy.pdf)
+**Documentation:**  https://www.canva.com/design/DAHQX4VDX-M/9G8s8MsY7TdaWtwc4H9QLg/view
 
 ---
 

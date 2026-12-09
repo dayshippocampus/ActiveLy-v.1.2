@@ -1,6 +1,6 @@
 # ActiveLy
 
-<img src="assets/app-icon.png" alt="ActiveLy App Icon" width="96" />
+<img src="Assets.xcassets/ImageIcon.imageset/AppIcon_ActiveLy3.png" alt="ActiveLy App Icon" width="96" />
 
 **ActiveLy** is a native iOS prototype designed to help patients with **Diabetes Mellitus** systematically log and visualize their physical activities supporting self-management at home or during clinical stays and providing a structured basis for medical consultations.
 
